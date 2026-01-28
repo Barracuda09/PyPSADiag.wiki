@@ -1,3 +1,5 @@
+Use the 120 Ohm termination resistor.
+
 AEE2004 / AEE2010
 - OBD2 connector use (Diagnostic CAN):
   - Pin 3 for CAN-H
